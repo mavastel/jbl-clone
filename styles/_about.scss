@@ -1,0 +1,20 @@
+.about {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  //DATA
+  &-data {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+  }
+
+  //IMAGE
+  &-image {
+    img {
+      width: 280px;
+    }
+  }
+}

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JBL Clone</title>
+
+    <!-- *CSS LİNK -->
+    <link rel="stylesheet" href="./styles/style.css" />
+
+    <!-- *FONT AWESOME CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- *HEADER -->
+    <header>
+      <nav>
+        <!-- !LOGO -->
+        <a href="#" class="logo">JBL</a>
+
+        <!-- !NAVIGATION -->
+        <ul class="nav-list">
+          <li>
+            <a href="#">Home</a>
+          </li>
+          <li>
+            <a href="#">About</a>
+          </li>
+          <li>
+            <a href="#">Favorites</a>
+          </li>
+          <li>
+            <a href="#">Modals</a>
+          </li>
+        </ul>
+
+        <button id="menu-btn">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </nav>
+    </header>
+
+    <!-- *HOME -->
+    <section class="home">
+      <!-- LEFT -->
+      <div class="home-left">
+        <span>Follow Us</span>
+
+        <div class="home-left-social">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <!-- CENTER -->
+      <div class="home-center">
+        <!-- IMAGE -->
+        <img src="./images/home-img.png" class="home-center-image" />
+
+        <!-- TITLE -->
+        <h1 class="home-center-title">
+          <span>J</span>
+          <span>B</span>
+          <span>L</span>
+        </h1>
+
+        <!-- TOOLTIP -->
+        <div class="home-center-tooltip">
+          <img src="./images/tooltip-right.svg" class="home-tooltip-image" />
+          <span class="home-center-tooltip-text">$500</span>
+        </div>
+      </div>
+    </section>
+    <!-- BUTTON -->
+    <div class="btn-container">
+      <button class="button">
+        Buy Now <i class="fa-solid fa-circle-play"></i>
+      </button>
+    </div>
+
+    <!-- *ABOUT -->
+    <section class="about">
+      <!-- ABOUT DATA -->
+      <div class="about-data">
+        <h2>More About Us</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla
+          quaerat, maiores cum ratione fugiat assumenda cupiditate quis
+          deserunt. Deleniti, eius.
+        </p>
+        <div class="btn-container">
+          <button class="button">
+            Know More <i class="fa-solid fa-circle-info"></i>
+          </button>
+        </div>
+      </div>
+      <!-- IMAGE -->
+      <div class="about-image">
+        <img src="./images/about-img.png" alt="about-image" />
+      </div>
+    </section>
+
+    <!-- *FAVORITES -->
+    <section class="favorites">
+      <!-- TITLE -->
+      <h2 class="section-title">Choose Your Favorite</h2>
+
+      <!-- CONTAINER -->
+      <div class="favorites-container">
+        <!-- CARD -->
+        <div class="card">
+          <img src="./images/favorite-1.png" alt="fav-1" />
+          <span>Black Model</span>
+        </div>
+
+        <!-- CARD -->
+        <div class="card">
+          <img src="./images/favorite-2.png" alt="fav-2" />
+          <span>White Model</span>
+        </div>
+
+        <!-- CARD -->
+        <div class="card">
+          <img src="./images/favorite-3.png" alt="fav-3" />
+          <span>Red Model</span>
+        </div>
+
+        <!-- CARD -->
+        <div class="card">
+          <img src="./images/favorite-4.png" alt="fav-4" />
+          <span>Teal Model</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- *MODEL -->
+    <section class="model">
+      <!-- TITLE -->
+      <h2 class="section-title">Model Specifications</h2>
+
+      <!-- MODEL CONTENT -->
+      <div class="model-content">
+        <!-- IMAGE -->
+        <img
+          src="./images/model-img.png"
+          class="model-image"
+          alt="model-image"
+        />
+
+        <!-- TOOLTIP-1 -->
+        <div class="model-tooltip model-tooltip-1">
+          <img src="./images/tooltip-right.svg" alt="" />
+          <span class="model-tooltip-text"> Best Comfort </span>
+        </div>
+        <!-- TOOLTIP-2 -->
+        <div class="model-tooltip model-tooltip-2">
+          <img src="./images/tooltip-right.svg" alt="" />
+          <span class="model-tooltip-text"> Easy Adjustment </span>
+        </div>
+        <!-- TOOLTIP-3-->
+        <div class="model-tooltip model-tooltip-3">
+          <img src="./images/tooltip-right.svg" alt="" />
+          <span class="model-tooltip-text"> Fast Charge </span>
+        </div>
+        <!-- TOOLTIP-4-->
+        <div class="model-tooltip model-tooltip-4">
+          <img src="./images/tooltip-right.svg" alt="" />
+          <span class="model-tooltip-text"> Custom Audio </span>
+        </div>
+      </div>
+
+      <div class="model-button-container">
+        <button class="button">
+          Buy Now <i class="fa-solid fa-circle-play"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- *SPONSOR -->
+    <section class="sponsor">
+      <div class="sponsor-container">
+        <img
+          class="sponsor-container-image"
+          src="./images/sponsor-1.png"
+          alt="sponsor-1"
+        />
+        <img
+          class="sponsor-container-image"
+          src="./images/sponsor-2.png"
+          alt="sponsor-2"
+        />
+        <img
+          class="sponsor-container-image"
+          src="./images/sponsor-3.png"
+          alt="sponsor-3"
+        />
+        <img
+          class="sponsor-container-image"
+          src="./images/sponsor-4.png"
+          alt="sponsor-4"
+        />
+      </div>
+    </section>
+
+    <!-- *FOOTER -->
+    <footer class="footer">
+      <!-- TOP -->
+      <h2 class="footer-logo">JBL</h2>
+
+      <!-- WRAPPER -->
+      <div class="footer-wrapper">
+        <!-- FOOTER BOX -->
+        <div class="footer-box">
+          <h1>Products</h1>
+
+          <ul>
+            <li><a href="#">Headphones</a></li>
+            <li><a href="#">Earphones</a></li>
+            <li><a href="#">Earbuds</a></li>
+            <li><a href="#">Accessories</a></li>
+          </ul>
+        </div>
+
+        <!-- FOOTER BOX -->
+        <div class="footer-box">
+          <h1>Support</h1>
+
+          <ul>
+            <li><a href="#">Product Help</a></li>
+            <li><a href="#">Register</a></li>
+            <li><a href="#">Updates</a></li>
+            <li><a href="#">Provides</a></li>
+          </ul>
+        </div>
+
+        <!-- FOOTER BOX CONTACT -->
+        <div class="footer-box">
+          <h1>Contact Us</h1>
+
+          <form class="footer-form">
+            <input type="email" placeholder="Enter your email" />
+            <button class="button">
+              Subscribe <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- BOTTOM -->
+      <div class="footer-bottom">
+        <div class="social">
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-x-twitter"></i>
+          <i class="fa-brands fa-youtube"></i>
+        </div>
+
+        <p>&copy; All Rights Reserved</p>
+      </div>
+    </footer>
+
+    <!-- *JS BAĞLANTI -->
+    <script src="./main.js"></script>
+  </body>
+</html>
